@@ -1,5 +1,5 @@
 | Occurences | Registry | Name | Comments |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | 19 | 0x00,0,152,1,-1 | Sensor Data Qty |   |
 |  1 | 0x00,0,405,0,-1 | *Refrigerant type |   |
 | 12 | 0x00,0,801,0,-1 | *Refrigerant type |   |
