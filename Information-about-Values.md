@@ -1,3 +1,5 @@
+Edit this page to enter your comments on the values.
+
 | Occurences | Registry | Name | Comments |
 | --- | --- | --- | --- |
 | 19 | 0x00,0,152,1,-1 | Sensor Data Qty |   |
