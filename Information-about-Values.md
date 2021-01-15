@@ -1,7 +1,7 @@
 Edit this page to enter your comments on the values.
 
-| Occurences | Registry | Name | Comments |
-| --- | --- | --- | --- |
+| Occurences | Registry | Comments |
+| --- | --- | --- |
 | 19 | 0x00,0,152,1 | Sensor Data Qty |   |
 |  1 | 0x00,0,405,0 | *Refrigerant type |   |
 | 12 | 0x00,0,801,0 | *Refrigerant type |   |
@@ -74,59 +74,59 @@ Edit this page to enter your comments on the values.
 |  1 | 0x10,3,307,1 | Other control 9 |   |
 | 19 | 0x10,4,203,1 | Error type |   |
 | 19 | 0x10,5,204,1 | Error Code |   |
-|  1 | 0x10,6,114,2 | Target Discharge Temp. |   |
-| 18 | 0x10,6,114,2 | Target Evap. Temp. |   |
-| 19 | 0x10,8,114,2 | Target Cond. Temp. |   |
+|  1 | 0x10,6,114,2, | rget Discharge Temp. |   |
+| 18 | 0x10,6,114,2, | rget Evap. Temp. |   |
+| 19 | 0x10,8,114,2, | rget Cond. Temp. |   |
 | 18 | 0x11,0,215,1 | O/U EEPROM (1st digit) |   |
 | 18 | 0x11,1,215,1 | O/U EEPROM (3rd 4th digit) |   |
 | 18 | 0x11,2,215,1 | O/U EEPROM (5th 6th digit) |   |
 | 18 | 0x11,3,215,1 | O/U EEPROM (7th 8th digit) |   |
 | 18 | 0x11,4,215,1 | O/U EEPROM (10th digit) |   |
 | 18 | 0x11,5,214,1 | O/U EEPROM (11th digit) |   |
-|  3 | 0x20,0,105,2 | Outdoor air temp. |   |
-| 16 | 0x20,0,105,2 | Outdoor air temp.(R1T) |   |
-|  2 | 0x20,10,105,2 | Leaving brine temp.(R6T) |   |
-|  4 | 0x20,10,105,2 | Liquid pipe temp. |   |
-| 12 | 0x20,10,105,2 | Liquid pipe temp.(R6T) |   |
-|  1 | 0x20,10,105,2 | Liquid temperature(R3T) |   |
-|  1 | 0x20,12,105,2 | Fin Temp. |   |
-| 10 | 0x20,12,105,2 | Heat sink temp. |   |
-|  1 | 0x20,12,105,2 | Heat sink temp.(R10T) |   |
-|  3 | 0x20,12,105,2 | INV fin temp. |   |
-|  4 | 0x20,12,105,2 | High Pressure |   |
-|  3 | 0x20,12,405,2 | High Pressure(T) |   |
-|  6 | 0x20,14,105,2 | Low Pressure |   |
-|  3 | 0x20,14,105,2 | Pressure sensor |   |
-| 10 | 0x20,14,105,2 | Pressure |   |
-|  5 | 0x20,14,405,2 | Low Pressure(T) |   |
-|  3 | 0x20,14,405,2 | Pressure sensor(T) |   |
-| 10 | 0x20,14,405,2 | Pressure(T) |   |
+|  3 | 0x20,0,105,2, | tdoor air temp. |   |
+| 16 | 0x20,0,105,2, | tdoor air temp.(R1T) |   |
+|  2 | 0x20,10,105,2, | aving brine temp.(R6T) |   |
+|  4 | 0x20,10,105,2, | quid pipe temp. |   |
+| 12 | 0x20,10,105,2, | quid pipe temp.(R6T) |   |
+|  1 | 0x20,10,105,2, | quid temperature(R3T) |   |
+|  1 | 0x20,12,105,2, | n Temp. |   |
+| 10 | 0x20,12,105,2, | at sink temp. |   |
+|  1 | 0x20,12,105,2, | at sink temp.(R10T) |   |
+|  3 | 0x20,12,105,2, | V fin temp. |   |
+|  4 | 0x20,12,105,2, | gh Pressure |   |
+|  3 | 0x20,12,405,2, | gh Pressure(T) |   |
+|  6 | 0x20,14,105,2, | w Pressure |   |
+|  3 | 0x20,14,105,2, | essure sensor |   |
+| 10 | 0x20,14,105,2, | essure |   |
+|  5 | 0x20,14,405,2, | w Pressure(T) |   |
+|  3 | 0x20,14,405,2, | essure sensor(T) |   |
+| 10 | 0x20,14,405,2, | essure(T) |   |
 |  5 | 0x20,16,105,2 | Not in use |   |
 |  1 | 0x20,16,105,2 | Sensor data 9 |   |
 |  5 | 0x20,18,105,2 | Not in use |   |
 |  1 | 0x20,18,105,2 | Sensor data 10 |   |
-|  2 | 0x20,2,105,2 | 2 phase thermistor (R4T) |   |
-| 15 | 0x20,2,105,2 | O/U Heat Exch. Temp. |   |
-|  2 | 0x20,2,105,2 | Outdoor heat exchanger temp. |   |
+|  2 | 0x20,2,105,2, | phase thermistor (R4T) |   |
+| 15 | 0x20,2,105,2, | U Heat Exch. Temp. |   |
+|  2 | 0x20,2,105,2, | tdoor heat exchanger temp. |   |
 |  1 | 0x20,20,105,2 | Sensor data 11 |   |
-| 19 | 0x20,4,105,2 | Discharge pipe temp. |   |
-|  1 | 0x20,6,105,2 | Suction Pipe Temperature |   |
-| 16 | 0x20,6,105,2 | Suction pipe temp. |   |
-|  2 | 0x20,6,105,2 | Suction pipe temp.(R3T) |   |
-|  2 | 0x20,8,105,2 | Entering brine temp.(R5T) |   |
-| 13 | 0x20,8,105,2 | Heat exchanger mid-temp. |   |
-|  2 | 0x20,8,105,2 | O/U Heat Exch. Mid-temp. |   |
-|  2 | 0x20,8,105,2 | Outdoor heat exchanger mid temp. |   |
+| 19 | 0x20,4,105,2, | scharge pipe temp. |   |
+|  1 | 0x20,6,105,2, | ction Pipe Temperature |   |
+| 16 | 0x20,6,105,2, | ction pipe temp. |   |
+|  2 | 0x20,6,105,2, | ction pipe temp.(R3T) |   |
+|  2 | 0x20,8,105,2, | tering brine temp.(R5T) |   |
+| 13 | 0x20,8,105,2, | at exchanger mid-temp. |   |
+|  2 | 0x20,8,105,2, | U Heat Exch. Mid-temp. |   |
+|  2 | 0x20,8,105,2, | tdoor heat exchanger mid temp. |   |
 | 19 | 0x21,0,105,2 | INV primary current (A) |   |
 |  1 | 0x21,0,105,2 | INV secondary current (A) |   |
 |  1 | 0x21,10,105,2 | Sensor data 6 |   |
-|  3 | 0x21,10,105,2 | Compressor outlet temperature |   |
-|  1 | 0x21,10,105,2 | Refrig. temp. evap.Out |   |
-|  1 | 0x21,10,152,2 | Compressor outlet temperature |   |
-| 13 | 0x21,11,105,2 | Refrig. temp. evap. In |   |
+|  3 | 0x21,10,105,2, | mpressor outlet temperature |   |
+|  1 | 0x21,10,105,2, | frig. temp. evap.Out |   |
+|  1 | 0x21,10,152,2, | mpressor outlet temperature |   |
+| 13 | 0x21,11,105,2, | frig. temp. evap. In |   |
 |  1 | 0x21,12,105,2 | Sensor data 7 |   |
-|  1 | 0x21,12,105,2 | Refrig. temp. evap.Out |   |
-| 13 | 0x21,13,105,2 | Refrig. temp. evap.Out |   |
+|  1 | 0x21,12,105,2, | frig. temp. evap.Out |   |
+| 13 | 0x21,13,105,2, | frig. temp. evap.Out |   |
 |  1 | 0x21,14,105,2 | Sensor data 8 |   |
 | 14 | 0x21,15,105,1 | Not in use |   |
 | 14 | 0x21,16,105,1 | Not in use |   |
@@ -139,13 +139,13 @@ Edit this page to enter your comments on the values.
 |  1 | 0x21,20,105,2 | Sensor data 11 |   |
 | 11 | 0x21,4,101,2 | Voltage (N-phase) (V) |   |
 |  2 | 0x21,4,101,2 | Voltage (V) |   |
-|  1 | 0x21,4,105,2 | Brine inlet temp. |   |
-|  5 | 0x21,4,105,2 | INV fin temp. |   |
+|  1 | 0x21,4,105,2, | ine inlet temp. |   |
+|  5 | 0x21,4,105,2, | V fin temp. |   |
 |  1 | 0x21,6,105,2 | Sensor data 4 |   |
-|  1 | 0x21,6,105,2 | Brine inlet temp. |   |
-|  1 | 0x21,6,105,2 | Brine outlet temp. |   |
-|  2 | 0x21,6,105,2 | Fan1 Fin temp. |   |
-|  1 | 0x21,6,152,2 | Fan1 Fin temp. |   |
+|  1 | 0x21,6,105,2, | ine inlet temp. |   |
+|  1 | 0x21,6,105,2, | ine outlet temp. |   |
+|  2 | 0x21,6,105,2, | n1 Fin temp. |   |
+|  1 | 0x21,6,152,2, | n1 Fin temp. |   |
 | 13 | 0x21,6,300,1 | Not in use |   |
 | 13 | 0x21,6,301,1 | Not in use |   |
 | 13 | 0x21,6,302,1 | Not in use |   |
@@ -154,47 +154,47 @@ Edit this page to enter your comments on the values.
 | 13 | 0x21,6,305,1 | Not in use |   |
 | 13 | 0x21,6,306,1 | Not in use |   |
 | 13 | 0x21,6,307,1 | Brine Flow Switch |   |
-| 13 | 0x21,7,105,2 | Brine inlet temp. |   |
+| 13 | 0x21,7,105,2, | ine inlet temp. |   |
 |  1 | 0x21,8,105,2 | Sensor data 5 |   |
-|  1 | 0x21,8,105,2 | Brine outlet temp. |   |
-|  2 | 0x21,8,105,2 | Fan2 Fin temp. |   |
-|  1 | 0x21,8,105,2 | Refrig. temp. evap. In |   |
-|  1 | 0x21,8,152,2 | Fan2 Fin temp. |   |
-| 13 | 0x21,9,105,2 | Brine outlet temp. |   |
-|  8 | 0x3*,0,151 | 1,"Expansion valve (pls) |   |
-|  2 | 0x3*,0,151 | 1,"Expansion valve 1 (pls) |   |
-| 10 | 0x3*,0,152 | 1,"INV frequency (rps) |   |
-|  3 | 0x3*,0,211 | 1,"Fan 1 (10 rpm) |   |
-|  7 | 0x3*,0,211 | 1,"Fan 1 (step) |   |
-| 10 | 0x3*,0,303 | 1,"4 Way Valve 5 |   |
-|  1 | 0x3*,0,303 | 1,"Crank case heater 5 |   |
-| 10 | 0x3*,0,303 | 1,"Solenoid Valve 5 |   |
-| 10 | 0x3*,0,304 | 1,"4 Way Valve 4 |   |
-| 10 | 0x3*,0,304 | 1,"Crank case heater 4 |   |
-| 10 | 0x3*,0,304 | 1,"Solenoid Valve 4 |   |
-| 10 | 0x3*,0,305 | 1,"4 Way Valve 3 |   |
-| 10 | 0x3*,0,305 | 1,"Crank case heater 3 |   |
-| 10 | 0x3*,0,305 | 1,"Solenoid Valve 3 |   |
-| 10 | 0x3*,0,306 | 1,"4 Way Valve 2 |   |
-| 10 | 0x3*,0,306 | 1,"Crank case heater 2 |   |
-| 10 | 0x3*,0,306 | 1,"STD Compressor 2 |   |
-|  2 | 0x3*,0,306 | 1,"SV (BPH) |   |
-|  1 | 0x3*,0,306 | 1,"SV2 (BPH) |   |
-|  7 | 0x3*,0,306 | 1,"Solenoid Valve 2 |   |
-|  8 | 0x3*,0,307 | 1,"4 Way Valve 1 |   |
-|  2 | 0x3*,0,307 | 1,"4 Way Valve |   |
-|  8 | 0x3*,0,307 | 1,"Crank case heater 1 |   |
-|  2 | 0x3*,0,307 | 1,"Crank case heater |   |
-| 10 | 0x3*,0,307 | 1,"STD Compressor 1 |   |
-|  1 | 0x3*,0,307 | 1,"SV (hot Gas) |   |
-|  1 | 0x3*,0,307 | 1,"SV1 (hot gas) |   |
-|  8 | 0x3*,0,307 | 1,"Solenoid Valve 1 |   |
-| 10 | 0x3*,1,152 | 1,"INV frequency 2 (rps) |   |
-| 10 | 0x3*,1,211 | 1,"Fan 2 (step) |   |
-| 10 | 0x3*,2,151 | 1,"Expansion valve 2 (pls) |   |
-| 10 | 0x3*,4,151 | 1,"Expansion valve 3 (pls) |   |
-| 10 | 0x3*,6,151 | 1,"Expansion valve 4 (pls) |   |
-| 10 | 0x3*,8,151 | 1,"Expansion valve 5 (pls) |   |
+|  1 | 0x21,8,105,2, | ine outlet temp. |   |
+|  2 | 0x21,8,105,2, | n2 Fin temp. |   |
+|  1 | 0x21,8,105,2, | frig. temp. evap. In |   |
+|  1 | 0x21,8,152,2, | n2 Fin temp. |   |
+| 13 | 0x21,9,105,2, | ine outlet temp. |   |
+|  8 | 0x30,0,151,2 | Expansion valve (pls) |   |
+|  2 | 0x30,0,151,2 | Expansion valve 1 (pls) |   |
+| 10 | 0x30,0,152,1 | INV frequency (rps) |   |
+|  3 | 0x30,0,211,1 | Fan 1 (10 rpm) |   |
+|  7 | 0x30,0,211,1 | Fan 1 (step) |   |
+| 10 | 0x30,0,303,1 | 4 Way Valve 5 |   |
+|  1 | 0x30,0,303,1 | Crank case heater 5 |   |
+| 10 | 0x30,0,303,1 | Solenoid Valve 5 |   |
+| 10 | 0x30,0,304,1 | 4 Way Valve 4 |   |
+| 10 | 0x30,0,304,1 | Crank case heater 4 |   |
+| 10 | 0x30,0,304,1 | Solenoid Valve 4 |   |
+| 10 | 0x30,0,305,1 | 4 Way Valve 3 |   |
+| 10 | 0x30,0,305,1 | Crank case heater 3 |   |
+| 10 | 0x30,0,305,1 | Solenoid Valve 3 |   |
+| 10 | 0x30,0,306,1 | 4 Way Valve 2 |   |
+| 10 | 0x30,0,306,1 | Crank case heater 2 |   |
+| 10 | 0x30,0,306,1 | STD Compressor 2 |   |
+|  2 | 0x30,0,306,1 | SV (BPH) |   |
+|  1 | 0x30,0,306,1 | SV2 (BPH) |   |
+|  7 | 0x30,0,306,1 | Solenoid Valve 2 |   |
+|  8 | 0x30,0,307,1 | 4 Way Valve 1 |   |
+|  2 | 0x30,0,307,1 | 4 Way Valve |   |
+|  8 | 0x30,0,307,1 | Crank case heater 1 |   |
+|  2 | 0x30,0,307,1 | Crank case heater |   |
+| 10 | 0x30,0,307,1 | STD Compressor 1 |   |
+|  1 | 0x30,0,307,1 | SV (hot Gas) |   |
+|  1 | 0x30,0,307,1 | SV1 (hot gas) |   |
+|  8 | 0x30,0,307,1 | Solenoid Valve 1 |   |
+| 10 | 0x30,1,152,1 | INV frequency 2 (rps) |   |
+| 10 | 0x30,1,211,1 | Fan 2 (step) |   |
+| 10 | 0x30,2,151,2 | Expansion valve 2 (pls) |   |
+| 10 | 0x30,4,151,2 | Expansion valve 3 (pls) |   |
+| 10 | 0x30,6,151,2 | Expansion valve 4 (pls) |   |
+| 10 | 0x30,8,151,2 | Expansion valve 5 (pls) |   |
 |  8 | 0x30,0,152,1 | INV frequency (rps) |   |
 |  1 | 0x30,0,152,1 | INV frequency 1 (rps) |   |
 |  1 | 0x30,0,303,1 | Solenoid Valve 5 |   |
@@ -202,12 +202,12 @@ Edit this page to enter your comments on the values.
 |  1 | 0x30,1,211,1 | Brine pump feedback |   |
 |  3 | 0x30,1,211,1 | Fan 1 (10 rpm) |   |
 |  5 | 0x30,1,211,1 | Fan 1 (step) |   |
-|  1 | 0x30,10,105,1 | Inlet water temp. (DMW) |   |
-|  1 | 0x30,10,113,1 | Inlet water temp. (DMW) |   |
+|  1 | 0x30,10,105,1, | let water temp. (DMW) |   |
+|  1 | 0x30,10,113,1, | let water temp. (DMW) |   |
 |  1 | 0x30,10,306,1 | Solenoid Valve 10 |   |
 |  1 | 0x30,10,307,1 | Solenoid Valve 9 |   |
-|  1 | 0x30,11,105,1 | Outlet water hex temp. before BUH (DLWB2) |   |
-|  1 | 0x30,11,113,1 | Outlet water hex temp. before BUH (DLWB2) |   |
+|  1 | 0x30,11,105,1, | tlet water hex temp. before BUH (DLWB2) |   |
+|  1 | 0x30,11,113,1, | tlet water hex temp. before BUH (DLWB2) |   |
 |  3 | 0x30,11,307,1 | 4 Way Valve |   |
 |  3 | 0x30,12,307,1 | Crank case heater |   |
 |  3 | 0x30,13,305,1 | Y3S |   |
@@ -249,13 +249,13 @@ Edit this page to enter your comments on the values.
 |  3 | 0x30,9,303,1 | Solenoid Valve 5 |   |
 |  3 | 0x30,9,304,1 | Solenoid Valve 4 |   |
 |  3 | 0x30,9,305,1 | Solenoid Valve 3 |   |
-|  1 | 0x30,9,305,1 | Solenoid Valve 3 |   |
+|  1 | 0x30,9,305,1, | lenoid Valve 3 |   |
 |  1 | 0x30,9,306,1 | SV2 (BPH) |   |
 |  2 | 0x30,9,306,1 | Solenoid Valve 2 |   |
-|  1 | 0x30,9,306,1 | LP bypass valve (Y3S) |   |
+|  1 | 0x30,9,306,1, |  bypass valve (Y3S) |   |
 |  1 | 0x30,9,307,1 | SV1 (hot gas) |   |
 |  2 | 0x30,9,307,1 | Solenoid Valve 1 |   |
-|  1 | 0x30,9,307,1 | Hot gas bypass valve (Y2S) |   |
+|  1 | 0x30,9,307,1, | t gas bypass valve (Y2S) |   |
 |  1 | 0x3x,0,306,1 | STD Compressor 2 |   |
 |  1 | 0x3x,0,307,1 | STD Compressor 1 |   |
 |  1 | 0x3x,1,152,1 | INV frequency 2 (rps) |   |
@@ -311,43 +311,43 @@ Edit this page to enter your comments on the values.
 | 11 | 0x60,5,203,1 | Error type |   |
 | 17 | 0x60,6,219,1 | I/U capacity code |   |
 |  2 | 0x60,6,219,1 | Indoor Unit Capacity |   |
-| 18 | 0x60,7,105,2 | DHW setpoint |   |
-|  1 | 0x60,7,105,2 | R/C Setpoint |   |
-|  1 | 0x60,9,105,2 | H/P Outlet Setpoint |   |
-| 18 | 0x60,9,105,2 | LW setpoint (main) |   |
+| 18 | 0x60,7,105,2, | W setpoint |   |
+|  1 | 0x60,7,105,2, | C Setpoint |   |
+|  1 | 0x60,9,105,2, | P Outlet Setpoint |   |
+| 18 | 0x60,9,105,2, |  setpoint (main) |   |
 | 19 | 0x61,0,307,1 | Data Enable/Disable |   |
 | 19 | 0x61,1,152,1 | Indoor Unit Address |   |
-| 18 | 0x61,10,105,2 | DHW tank temp. (R5T) |   |
-|  1 | 0x61,10,105,2 | DHW temperature(R5T) |   |
-| 16 | 0x61,12,105,2 | Indoor ambient temp. (R1T) |   |
-|  2 | 0x61,12,105,2 | RT Temp. |   |
-|  1 | 0x61,12,105,2 | Remocon thermistor |   |
-|  2 | 0x61,13,105,2 | Ext. indoor ambient sensor (R6T) |   |
-| 13 | 0x61,14,105,2 | Ext. indoor ambient sensor (R6T) |   |
-|  2 | 0x61,14,105,2 | Outdoor Ambient or Ext Sensor |   |
-| 15 | 0x61,2,105,2 | Leaving water temp. before BUH (R1T) |   |
-|  1 | 0x61,2,105,2 | Outlet PHE(R1T) |   |
-|  3 | 0x61,2,105,2 | Outlet Water Heat Exch. Temp. (R1T) |   |
-| 15 | 0x61,4,105,2 | Leaving water temp. after BUH (R2T) |   |
-|  1 | 0x61,4,105,2 | Outlet BUH(R2T) |   |
-|  3 | 0x61,4,105,2 | Outlet Water BUH Temp. (R2T) |   |
-|  1 | 0x61,6,105,2 | Liquid temperature(R3T) |   |
-| 18 | 0x61,6,105,2 | Refrig. Temp. liquid side (R3T) |   |
-|  1 | 0x61,8,105,2 | Inlet temperature(R4T) |   |
-| 18 | 0x61,8,105,2 | Inlet water temp.(R4T) |   |
+| 18 | 0x61,10,105,2, | W tank temp. (R5T) |   |
+|  1 | 0x61,10,105,2, | W temperature(R5T) |   |
+| 16 | 0x61,12,105,2, | door ambient temp. (R1T) |   |
+|  2 | 0x61,12,105,2, |  Temp. |   |
+|  1 | 0x61,12,105,2, | mocon thermistor |   |
+|  2 | 0x61,13,105,2, | t. indoor ambient sensor (R6T) |   |
+| 13 | 0x61,14,105,2, | t. indoor ambient sensor (R6T) |   |
+|  2 | 0x61,14,105,2, | tdoor Ambient or Ext Sensor |   |
+| 15 | 0x61,2,105,2, | aving water temp. before BUH (R1T) |   |
+|  1 | 0x61,2,105,2, | tlet PHE(R1T) |   |
+|  3 | 0x61,2,105,2, | tlet Water Heat Exch. Temp. (R1T) |   |
+| 15 | 0x61,4,105,2, | aving water temp. after BUH (R2T) |   |
+|  1 | 0x61,4,105,2, | tlet BUH(R2T) |   |
+|  3 | 0x61,4,105,2, | tlet Water BUH Temp. (R2T) |   |
+|  1 | 0x61,6,105,2, | quid temperature(R3T) |   |
+| 18 | 0x61,6,105,2, | frig. Temp. liquid side (R3T) |   |
+|  1 | 0x61,8,105,2, | let temperature(R4T) |   |
+| 18 | 0x61,8,105,2, | let water temp.(R4T) |   |
 | 18 | 0x62,0,307,1 | Data Enable/Disable |   |
 | 18 | 0x62,1,152,1 | Indoor Unit Address |   |
-| 18 | 0x62,11,105,1 | Water pressure |   |
+| 18 | 0x62,11,105,1, | ter pressure |   |
 | 18 | 0x62,12,152,1 | Water pump signal (0:max-100:stop) |   |
 |  2 | 0x62,13,152,1 | 3 way Valve Mixing 1 |   |
 | 16 | 0x62,13,152,1 | [Future] 3 way Valve Mixing 1 |   |
 |  2 | 0x62,14,152,1 | 3 way Valve Mixing 2 |   |
 | 16 | 0x62,14,152,1 | [Future] 3 way Valve Mixing 2 |   |
-|  1 | 0x62,15,105,2 | Pressure sensor |   |
-|  3 | 0x62,15,105,2 | Refrigerant pressure sensor |   |
+|  1 | 0x62,15,105,2, | essure sensor |   |
+|  3 | 0x62,15,105,2, | frigerant pressure sensor |   |
 | 10 | 0x62,15,152,1 | Not in use |   |
 |  1 | 0x62,15,152,2 | Not in use |   |
-|  3 | 0x62,15,152,2 | Refrigerant pressure sensor |   |
+|  3 | 0x62,15,152,2, | frigerant pressure sensor |   |
 | 10 | 0x62,16,300,1 | Not in use |   |
 | 10 | 0x62,16,301,1 | Not in use |   |
 | 10 | 0x62,16,302,1 | Not in use |   |
@@ -372,8 +372,8 @@ Edit this page to enter your comments on the values.
 | 18 | 0x62,2,305,1 | Storage comfort ON/OFF |   |
 | 18 | 0x62,2,306,1 | Storage eco ON/OFF |   |
 | 18 | 0x62,2,307,1 | Reheat ON/OFF |   |
-| 18 | 0x62,3,105,2 | LW setpoint (add) |   |
-| 18 | 0x62,5,105,2 | RT setpoint |   |
+| 18 | 0x62,3,105,2, |  setpoint (add) |   |
+| 18 | 0x62,5,105,2, |  setpoint |   |
 | 18 | 0x62,7,300,1 | Pwr consumption limit 1 |   |
 | 18 | 0x62,7,301,1 | Pwr consumption limit 2 |   |
 | 18 | 0x62,7,302,1 | Pwr consumption limit 3 |   |
@@ -421,31 +421,31 @@ Edit this page to enter your comments on the values.
 |  2 | 0x63,9,215,1 | Not in use |   |
 | 17 | 0x64,0,307,1 | Data Enable/Disable |   |
 | 17 | 0x64,1,152,1 | Indoor Unit Address |   |
-|  7 | 0x64,10,105,2 | Mixed water temp. |   |
-|  7 | 0x64,10,118,2 | Mixed water temp.(R7T) |   |
-|  8 | 0x64,12,105,2 | 2nd Domestic hot water temperature |   |
+|  7 | 0x64,10,105,2, | xed water temp. |   |
+|  7 | 0x64,10,118,2, | xed water temp.(R7T) |   |
+|  8 | 0x64,12,105,2, | d Domestic hot water temperature |   |
 |  1 | 0x64,14,152,1 | Target delta T heating |   |
-|  7 | 0x64,14,152,1 | Target delta T heating |   |
+|  7 | 0x64,14,152,1, | rget delta T heating |   |
 |  1 | 0x64,15,152,1 | Target delta T cooling |   |
-|  7 | 0x64,15,152,1 | Target delta T cooling |   |
+|  7 | 0x64,15,152,1, | rget delta T cooling |   |
 |  3 | 0x64,2,300,1 | Hybrid DHW operation mode |   |
 | 17 | 0x64,2,301,1 | Bypass Valve Output |   |
 | 17 | 0x64,2,302,1 | Boiler DHW Demand |   |
 | 17 | 0x64,2,303,1 | Boiler Operation Demand |   |
 | 17 | 0x64,2,316,1 | Hybrid Op. Mode |   |
 | 17 | 0x64,3,105,2 | BE_COP |   |
-| 17 | 0x64,5,105,2 | Hybrid Heating Target Temp. |   |
-| 17 | 0x64,7,105,2 | Boiler Heating Target Temp. |   |
+| 17 | 0x64,5,105,2, | brid Heating Target Temp. |   |
+| 17 | 0x64,7,105,2, | iler Heating Target Temp. |   |
 |  2 | 0x64,9,300,1 | Main pump |   |
 |  2 | 0x64,9,301,1 | Add pump |   |
 | 12 | 0x64,9,301,1 | Main pump |   |
 | 12 | 0x64,9,302,1 | Add pump |   |
-|  2 | 0xA0,0,119,2 | Suction temp |   |
+|  2 | 0xA0,0,119,2, | ction temp |   |
 |  2 | 0xA0,10,152,1 | O/U MPU ID |   |
 |  2 | 0xA0,11,152,1 | O/U MPU ID |   |
 |  2 | 0xA0,12,300,1 | 52C Output |   |
 |  2 | 0xA0,12,301,1 | 4 way valve (Y1S) |   |
-|  1 | 0xA0,12,301,1 | 4 way valve (Y1S) |   |
+|  1 | 0xA0,12,301,1, | way valve (Y1S) |   |
 |  2 | 0xA0,12,302,1 | Solenoid Valve 1 |   |
 |  1 | 0xA0,12,303,1 | SV (drain pan heater) |   |
 |  1 | 0xA0,12,303,1 | Solenoid Valve 2 |   |
@@ -457,18 +457,18 @@ Edit this page to enter your comments on the values.
 |  2 | 0xA0,13,301,1 | Indoor unit blowout 50 ° C flag |   |
 |  2 | 0xA0,13,302,1 | During emergency operation |   |
 |  2 | 0xA0,13,303,1 | Discharge Temp. Drop |   |
-|  2 | 0xA0,14,105,2 | Compressor port temperature |   |
-|  2 | 0xA0,2,119,2 | Outdoor heat exchanger temp. |   |
-|  2 | 0xA0,4,119,2 | Liquid pipe temp. |   |
-|  2 | 0xA0,6,119,2 | Pressure |   |
+|  2 | 0xA0,14,105,2, | mpressor port temperature |   |
+|  2 | 0xA0,2,119,2, | tdoor heat exchanger temp. |   |
+|  2 | 0xA0,4,119,2, | quid pipe temp. |   |
+|  2 | 0xA0,6,119,2, | essure |   |
 |  2 | 0xA0,8,151,2 | Expansion valve 3 (pls) |   |
-|  3 | 0xA1,0,119,2 | Water heat exchanger inlet temp. |   |
-|  3 | 0xA1,2,119,2 | Water heat exchanger outlet temp. |   |
+|  3 | 0xA1,0,119,2, | ter heat exchanger inlet temp. |   |
+|  3 | 0xA1,2,119,2, | ter heat exchanger outlet temp. |   |
 |  3 | 0xA1,4,300,1 | PHE Heater |   |
 |  3 | 0xA1,4,301,1 | Bottom Plate Heater |   |
 |  2 | 0xA1,4,302,1 | Liquid INJ solenoid valve (Y4S) |   |
-|  2 | 0xA1,5,114,2 | Target Discharge Temp. |   |
-|  2 | 0xA1,7,114,2 | Target port temperature |   |
+|  2 | 0xA1,5,114,2, | rget Discharge Temp. |   |
+|  2 | 0xA1,7,114,2, | rget port temperature |   |
 |  2 | 0xA1,9,300,1 | Alterma LT setting |   |
 |  2 | 0xA1,9,301,1 | Hydro split setting |   |
 |  2 | 0xA1,9,302,1 | GSHP setting |   |
