@@ -1,0 +1,21 @@
+| Definition file | Description | Applicable models |
+| --- | --- | --- |
+| ALTHERMA(BIZONE_CB_04-08KW).h |          |              |
+| ALTHERMA(BIZONE_CB_11-16KW).h |          |              |
+| ALTHERMA(GSHP).h |          |              |
+| ALTHERMA(GSHP2).h |          |              |
+| ALTHERMA(HPSU6_ULTRA).h |          |              |
+| ALTHERMA(HYBRID).h |          |              |
+| ALTHERMA(LT-D7_E_BML).h |          |              |
+| ALTHERMA(LT_11-16KW_HYDROSPLIT_HYDRO_UNIT).h |          |              |
+| ALTHERMA(LT_CA_CB_04-08KW).h |          |              |
+| ALTHERMA(LT_CA_CB_11-16KW).h |          |              |
+| ALTHERMA(LT_DA_04-08KW).h |          |              |
+| ALTHERMA(LT_DA_PAIR_BML).h |          |              |
+| ALTHERMA(LT_GAS_INJ)20200702.h |          |              |
+| ALTHERMA(LT_MULTI_DHWHP).h |          |              |
+| ALTHERMA(LT_MULTI_HYBRID).h |          |              |
+| ALTHERMA(MONOBLOC_CA_05-07KW).h |          |              |
+| ALTHERMA(TOP-GRADE).h |          |              |
+| DAIKIN_MINI_INVERTER_CHILLER04-08KW.h |          |              |
+| DEFAULT.h |          |              |
