@@ -2,8 +2,8 @@
 | --- | --- | --- |
 | ALTHERMA(BIZONE_CB_04-08KW).h |          |              |
 | ALTHERMA(BIZONE_CB_11-16KW).h |          |              |
-| ALTHERMA(GSHP).h |          |              |
-| ALTHERMA(GSHP2).h |          |              |
+| ALTHERMA(GSHP).h |   Hybrid DHW operation mode       |              |
+| ALTHERMA(GSHP2).h |  Hybrid DHW operation mode        |              |
 | ALTHERMA(HPSU6_ULTRA).h |          |              |
 | ALTHERMA(HYBRID).h |          |              |
 | ALTHERMA(LT-D7_E_BML).h |          |              |
