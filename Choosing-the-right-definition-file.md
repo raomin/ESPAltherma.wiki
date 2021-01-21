@@ -1,3 +1,8 @@
+Choosing the right definition file can seem a bit difficult with just the file name.
+But don't worry, the definition files are mostly identical. Only few names will differ regarding specific feature of an heat pump (DWH or not, hybrid or not, etc.).
+Choosing the wrong definition file will not prevent ESPAltherma to work, you may just be missing little information.
+
+
 | Definition file | Description | Applicable models |
 | --- | --- | --- |
 | ALTHERMA(BIZONE_CB_04-08KW).h |          |              |
