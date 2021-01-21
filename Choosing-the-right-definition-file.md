@@ -8,7 +8,7 @@
 | ALTHERMA(HYBRID).h |          |              |
 | ALTHERMA(LT-D7_E_BML).h |          |              |
 | ALTHERMA(LT_11-16KW_HYDROSPLIT_HYDRO_UNIT).h |          |              |
-| ALTHERMA(LT_CA_CB_04-08KW).h |          |              |
+| ALTHERMA(LT_CA_CB_04-08KW).h |    EHBH04CB3V <br> EHBX04CB3V <br> EHBH08CB3V <br> EHBX08CB3V <br> EHBH08CB9W <br> EHBX08CB9W     |              |
 | ALTHERMA(LT_CA_CB_11-16KW).h |          |              |
 | ALTHERMA(LT_DA_04-08KW).h |          |              |
 | ALTHERMA(LT_DA_PAIR_BML).h |          |              |
