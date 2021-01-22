@@ -11,7 +11,7 @@ Choosing the wrong definition file will not prevent ESPAltherma to work, you may
 | ALTHERMA(BIZONE_CB_11-16KW).h |          |              |
 | ALTHERMA(GSHP).h |   Hybrid DHW operation mode       |              |
 | ALTHERMA(GSHP2).h |  Hybrid DHW operation mode        |              |
-| ALTHERMA(HPSU6_ULTRA).h |          |              |
+| ALTHERMA(HPSU6_ULTRA).h |          |       EHSX08P30D2       |
 | ALTHERMA(HYBRID).h |          |              |
 | ALTHERMA(LT-D7_E_BML).h |          |              |
 | ALTHERMA(LT_11-16KW_HYDROSPLIT_HYDRO_UNIT).h |          |              |
