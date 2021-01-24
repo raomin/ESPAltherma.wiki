@@ -11,8 +11,7 @@ Choosing the wrong definition file will not prevent ESPAltherma to work, you may
 | ALTHERMA(BIZONE_CB_11-16KW).h |          |              |
 | ALTHERMA(GSHP).h |   Hybrid DHW operation mode       |              |
 | ALTHERMA(GSHP2).h |  Hybrid DHW operation mode        |              |
-| ALTHERMA(HPSU6_ULTRA).h |    Rotex HPSU Ultra = Daikin Altherma ECH2O = R(E)HSX08(06)P50(30)D2 + R(E)RGA08(06)DAV3 <br>
-(„R“ = Rotex, „E“ = Daikin, „08“ or „06“ = rated power, „50“ or „30“ = DHW capacity x 10)      |       EHSX08P30D2 <br> RHSX08P50D2   |
+| ALTHERMA(HPSU6_ULTRA).h |    Rotex HPSU Ultra = Daikin Altherma ECH2O = R(E)HSX08(06)P50(30)D2 + R(E)RGA08(06)DAV3 <br>(„R“ = Rotex, „E“ = Daikin, „08“ or „06“ = rated power, „50“ or „30“ = DHW capacity x 10)      |       EHSX08P30D2 <br> RHSX08P50D2   |
 | ALTHERMA(HYBRID).h |          |              |
 | ALTHERMA(LT-D7_E_BML).h |          |              |
 | ALTHERMA(LT_11-16KW_HYDROSPLIT_HYDRO_UNIT).h |          |              |
