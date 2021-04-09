@@ -287,7 +287,7 @@ Edit this page to enter your comments on the values.
 |  19   |   0x60,2,300,1   | Freeze Protection for water piping |                             | 
 |  19   |   0x60,2,301,1   | Silent Mode |                             | 
 |  19   |   0x60,2,302,1   | Freeze Protection |                             | 
-|  19   |   0x60,2,303,1   | Thermostat ON/OFF |                             | 
+|  19   |   0x60,2,303,1   | Thermostat ON/OFF | This appears to be ANY thermostat: main or additional zone, DHW tank or room frost protection | 
 |  18   |   0x60,2,315,1   | I/U operation mode |                             | 
 |  1   |   0x60,2,315,1   | Indoor Operation Mode |                             | 
 |  19   |   0x60,3,204,1   | Error Code |                             | 
