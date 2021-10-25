@@ -110,7 +110,7 @@ Edit this page to enter your comments on the values.
 |  2   |   0x20,8,105,2, | O/U Heat Exch. Mid-temp. |                             | 
 |  2   |   0x20,8,105,2, | Outdoor heat exchanger mid temp. |                             | 
 |  19   |   0x21,0,105,2   | INV primary current (A) |                             | 
-|  1   |   0x21,0,105,2   | INV secondary current (A) |                             | 
+|  1   |   0x21,0,105,2   | INV secondary current (A) | Primary current is what goes into the inverter (230V/50Hz). Output current is the pulsed three phase current to the motor (variable voltage and frequency)                            | 
 |  1   |   0x21,10,105,2   | Sensor data 6 |                             | 
 |  3   |   0x21,10,105,2, | Compressor outlet temperature |                             | 
 |  1   |   0x21,10,105,2, | Refrig. temp. evap.Out |                             | 
@@ -127,7 +127,7 @@ Edit this page to enter your comments on the values.
 |  14   |   0x21,18,105,1   | Not in use |                             | 
 |  1   |   0x21,18,105,2   | Sensor data 10 |                             | 
 |  1   |   0x21,2,101,2   | Voltage (N-phase) (V) |                             | 
-|  18   |   0x21,2,105,2   | INV secondary current (A) |                             | 
+|  18   |   0x21,2,105,2   | INV secondary current (A) |                          | 
 |  1   |   0x21,20,105,2   | Sensor data 11 |                             | 
 |  11   |   0x21,4,101,2   | Voltage (N-phase) (V) |                             | 
 |  2   |   0x21,4,101,2   | Voltage (V) |                             | 
