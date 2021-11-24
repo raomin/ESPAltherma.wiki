@@ -26,7 +26,7 @@ Edit this page to enter your comments on the values.
 |  19   |   0x00,7,152,1   | Solenoid valve Qty |                             | 
 |  19   |   0x00,8,152,1   | Max. connectable indoor units |                             | 
 |  19   |   0x00,9,152,1   | Connected Indoor Unit Qty |                             | 
-|  19   |   0x10,0,217,1   | Operation Mode |                             | 
+|  19   |   0x10,0,217,1   | Operation Mode |   tells you whether the compressor is doing nothing ('Fan only') or `Heating`    | 
 |  19   |   0x10,1,300,1   | Low noise control |                             | 
 |  19   |   0x10,1,301,1   | Demand Signal |                             | 
 |  19   |   0x10,1,302,1   | Pressure equalizing operation |                             | 
@@ -288,7 +288,7 @@ Edit this page to enter your comments on the values.
 |  19   |   0x60,2,301,1   | Silent Mode |                             | 
 |  19   |   0x60,2,302,1   | Freeze Protection |                             | 
 |  19   |   0x60,2,303,1   | Thermostat ON/OFF | This appears to be ANY thermostat: main or additional zone, DHW tank or room frost protection | 
-|  18   |   0x60,2,315,1   | I/U operation mode |                             | 
+|  18   |   0x60,2,315,1   | I/U operation mode | Tells you for what the compressor is running: `DHW` (default) or `Heating` or both `Heating + DHW`                          | 
 |  1   |   0x60,2,315,1   | Indoor Operation Mode |                             | 
 |  19   |   0x60,3,204,1   | Error Code |                             | 
 |  11   |   0x60,4,152,1   | Error detailed code |                             | 
