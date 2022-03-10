@@ -17,7 +17,7 @@ Choosing the wrong definition file will not prevent ESPAltherma to work, you may
 | ALTHERMA(LT_11-16KW_HYDROSPLIT_HYDRO_UNIT).h |          |              |
 | ALTHERMA(LT_CA_CB_04-08KW).h |        |       EHBH04CB3V <br> EHBX04CB3V <br> EHBH08CB3V <br> EHBX08CB3V <br> EHBH08CB9W <br> EHBX08CB9W ?       |
 | ALTHERMA(LT_CA_CB_11-16KW).h |          |              |
-| ALTHERMA(LT_DA_04-08KW).h |          |      EHBX08DA9W<br>EHVH08S18DA6V (EHVH-D6V)   |
+| ALTHERMA(LT_DA_04-08KW).h |          |      EHBX08DA9W<br>EHVH08S18DA6V (EHVH-D6V) <br> EHVH08s18ea9w |
 | ALTHERMA(LT_DA_PAIR_BML).h |          |              |
 | ALTHERMA(LT_GAS_INJ)20200702.h |          |              |
 | ALTHERMA(LT_MULTI_DHWHP).h |          |              |
