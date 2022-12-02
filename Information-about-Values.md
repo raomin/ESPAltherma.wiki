@@ -27,7 +27,7 @@ Edit this page to enter your comments on the values.
 |  19   |   0x00,8,152,1   | Max. connectable indoor units |                             | 
 |  19   |   0x00,9,152,1   | Connected Indoor Unit Qty |                             | 
 |  19   |   0x10,0,217,1   | Operation Mode |   tells you whether the compressor is doing nothing ('Fan only') or `Heating`    | 
-|  19   |   0x10,1,300,1   | Low noise control |                             | 
+|  19   |   0x10,1,300,1   | Low noise control |Tells you whether the compressor is in low noise.| 
 |  19   |   0x10,1,301,1   | Demand Signal |                             | 
 |  19   |   0x10,1,302,1   | Pressure equalizing operation |                             | 
 |  19   |   0x10,1,303,1   | Oil Return Operation |                             | 
