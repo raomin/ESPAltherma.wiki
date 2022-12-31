@@ -24,6 +24,6 @@ Choosing the wrong definition file will not prevent ESPAltherma to work, you may
 | ALTHERMA(LT_MULTI_DHWHP).h |          |              |
 | ALTHERMA(LT_MULTI_HYBRID).h |          |              |
 | ALTHERMA(MONOBLOC_CA_05-07KW).h |          |              |
-| ALTHERMA(TOP-GRADE).h |          |              |
+| ALTHERMA(TOP-GRADE).h |   3 H HT  High temperature     |              |
 | DAIKIN_MINI_INVERTER_CHILLER04-08KW.h |          |              |
 | DEFAULT.h |          |              |
