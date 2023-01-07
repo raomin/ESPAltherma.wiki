@@ -1,7 +1,7 @@
 Choosing the right definition file can seem a bit difficult with just the file name.
 
 But don't worry, **the definition files are mostly identical**. Only few names will differ regarding specific feature of an heat pump (DWH or not, hybrid or not, etc.).
-If in doubt, get the `ALTHERMA(LT_11-16KW_HYDROSPLIT_HYDRO_UNIT).h`
+If in doubt, get the `DEFAULT.h`
 
 Choosing the wrong definition file will not prevent ESPAltherma to work, you may just be missing little information.
 
