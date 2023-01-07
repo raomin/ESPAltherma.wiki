@@ -15,7 +15,7 @@ Choosing the wrong definition file will not prevent ESPAltherma to work, you may
 | ALTHERMA(HPSU6_ULTRA).h |    Rotex HPSU Ultra = Daikin Altherma ECH2O = R(E)HSX08(06)P50(30)D2 + R(E)RGA08(06)DAV3 <br>(„R“ = Rotex, „E“ = Daikin, „08“ or „06“ = rated power, „50“ or „30“ = DHW capacity x 10)      |       EHSX08P30D2 <br> RHSX08P50D2   |
 | ALTHERMA(HYBRID).h |          |              |
 | ALTHERMA(LT-D7_E_BML).h |          |              |
-| ALTHERMA(LT_11-16KW_HYDROSPLIT_HYDRO_UNIT).h |          |              |
+| ALTHERMA(LT_11-16KW_HYDROSPLIT_HYDRO_UNIT).h |          |        EABH*D6V  EAV(H-Z)*D6V >11KW      |
 | ALTHERMA(LT_CA_CB_04-08KW).h |        |       EHBH04CB3V <br> EHBX04CB3V <br> EHBH08CB3V <br> EHBX08CB3V <br> EHBH08CB9W <br> EHBX08CB9W ?       |
 | ALTHERMA(LT_CA_CB_11-16KW).h |          |              |
 | ALTHERMA(LT_DA_04-08KW).h |          |      EHBX08DA9W<br>EHVH08S18DA6V (EHVH-D6V) <br> EHVH08S18EA9W |
@@ -26,4 +26,4 @@ Choosing the wrong definition file will not prevent ESPAltherma to work, you may
 | ALTHERMA(MONOBLOC_CA_05-07KW).h |          |              |
 | ALTHERMA(TOP-GRADE).h |   3 H HT  High temperature     |              |
 | DAIKIN_MINI_INVERTER_CHILLER04-08KW.h |          |              |
-| DEFAULT.h |          |              |
+| DEFAULT.h |     Good if you're not sure     |              |
