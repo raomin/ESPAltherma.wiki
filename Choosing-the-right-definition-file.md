@@ -13,7 +13,7 @@ Choosing the wrong definition file will not prevent ESPAltherma to work, you may
 | ALTHERMA(GSHP).h |   Ground source heat pump. Hybrid DHW operation mode       |              |
 | ALTHERMA(GSHP2).h |  Ground source heat pump. Hybrid DHW operation mode        |              |
 | ALTHERMA(HPSU6_ULTRA).h |    Rotex HPSU Ultra = Daikin Altherma ECH2O = R(E)HSX08(06)P50(30)D2 + R(E)RGA08(06)DAV3 <br>(„R“ = Rotex, „E“ = Daikin, „08“ or „06“ = rated power, „50“ or „30“ = DHW capacity x 10)      |       EHSX08P30D2 <br> RHSX08P50D2   |
-| ALTHERMA(HYBRID).h |          |              |
+| ALTHERMA(HYBRID).h |   HeatPump + GAZ    |              |
 | ALTHERMA(LT-D7_E_BML).h |          |              |
 | ALTHERMA(LT_11-16KW_HYDROSPLIT_HYDRO_UNIT).h |          |        EABH*D6V  EAV(H-Z)*D6V >11KW      |
 | ALTHERMA(LT_CA_CB_04-08KW).h |        |       EHBH04CB3V <br> EHBX04CB3V <br> EHBH08CB3V <br> EHBX08CB3V <br> EHBH08CB9W <br> EHBX08CB9W ?       |
