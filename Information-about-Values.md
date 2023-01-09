@@ -31,7 +31,7 @@ Edit this page to enter your comments on the values.
 |  19   |   0x10,1,301,1   | Demand Signal |                             | 
 |  19   |   0x10,1,302,1   | Pressure equalizing operation |                             | 
 |  19   |   0x10,1,303,1   | Oil Return Operation |                             | 
-|  19   |   0x10,1,304,1   | Defrost Operation |   Tells you whether the defrost operation is active of not.   | 
+|  19   |   0x10,1,304,1   | Defrost Operation |   Tells you whether the defrost operation is active or not.   | 
 |  19   |   0x10,1,305,1   | Startup Control |                             | 
 |  19   |   0x10,1,306,1   | Restart standby |                             | 
 |  19   |   0x10,1,307,1   | Thermostat ON/OFF |                             | 
