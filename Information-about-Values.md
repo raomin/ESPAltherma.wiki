@@ -126,10 +126,10 @@ Edit this page to enter your comments on the values.
 |  14   |   0x21,17,105,1   | Not in use |                             | 
 |  14   |   0x21,18,105,1   | Not in use |                             | 
 |  1   |   0x21,18,105,2   | Sensor data 10 |                             | 
-|  1   |   0x21,2,101,2   | Voltage (N-phase) (V) |                             | 
-|  18   |   0x21,2,105,2   | INV secondary current (A) |                          | 
+|  1   |   0x21,2,101,2   | Voltage (N-phase) (V) |  the voltage after the "transformer" for the compressor. | 
+|  18   |   0x21,2,105,2   | INV secondary current (A) | the current after the "transformer" for each phase (there are always 3!)| 
 |  1   |   0x21,20,105,2   | Sensor data 11 |                             | 
-|  11   |   0x21,4,101,2   | Voltage (N-phase) (V) |                             | 
+|  11   |   0x21,4,101,2   | Voltage (N-phase) (V) |  the voltage after the "transformer" for the compressor.| 
 |  2   |   0x21,4,101,2   | Voltage (V) |                             | 
 |  1   |   0x21,4,105,2, | Brine inlet temp. |                             | 
 |  5   |   0x21,4,105,2, | INV fin temp. |                             | 
