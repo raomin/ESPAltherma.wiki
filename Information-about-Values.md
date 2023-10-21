@@ -249,8 +249,8 @@ Edit this page to enter your comments on the values.
 |  1   |   0x60,0,307,1   | Data Enable/Disable |                             | 
 |  19   |   0x60,1,152,1   | Indoor Unit Address |                             | 
 |  19   |   0x60,11,300,1   | Bivalent Operation |                             | 
-|  19   |   0x60,11,301,1   | Not in use | Status of Smart Grid Contact 2        | 
-|  19   |   0x60,11,302,1   | Not in use | Status of Smart Grid Contact 1        | 
+|  19   |   0x60,11,301,1   | Not in use | Status of Smart Grid Contact 1        | 
+|  19   |   0x60,11,302,1   | Not in use | Status of Smart Grid Contact 2        | 
 |  19   |   0x60,11,303,1   | Solar input |                             | 
 |  18   |   0x60,11,304,1   | Benefit kWh rate power supply |                             | 
 |  1   |   0x60,11,304,1   | HP tariff input |                             | 
