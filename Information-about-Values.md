@@ -134,7 +134,7 @@ Edit this page to enter your comments on the values.
 |  1   |   0x21,4,105,2, | Brine inlet temp. |                             | 
 |  5   |   0x21,4,105,2, | INV fin temp. |                             | 
 |  1   |   0x21,6,105,2   | Sensor data 4 |                             | 
-|  1   |   0x21,6,105,2, | Brine inlet temp. |                             | 
+|  1   |   0x21,6,105,2, | Brine inlet temp. |                             | Brine is the material that is used to cool or heat in the pump outside
 |  1   |   0x21,6,105,2, | Brine outlet temp. |                             | 
 |  2   |   0x21,6,105,2, | Fan1 Fin temp. |                             | 
 |  1   |   0x21,6,152,2, | Fan1 Fin temp. |                             | 
