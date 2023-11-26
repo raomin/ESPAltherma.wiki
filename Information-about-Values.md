@@ -309,9 +309,9 @@ Edit this page to enter your comments on the values.
 |  2   |   0x61,12,105,2, | RT Temp. |                             | 
 |  1   |   0x61,12,105,2, | Remocon thermistor |                             | 
 |  2   |   0x61,13,105,2, | Ext. indoor ambient sensor (R6T) |                             | 
-|  13   |   0x61,14,105,2, | Ext. indoor ambient sensor (R6T) |                             | 
+|  13   |   0x61,14,105,2, | Ext. indoor ambient sensor (R6T) | This is indoor or outdoor remote/external temp sensor | 
 |  2   |   0x61,14,105,2, | Outdoor Ambient or Ext Sensor |                             | 
-|  15   |   0x61,2,105,2, | Leaving water temp. before BUH (R1T) |                             | 
+|  15   |   0x61,2,105,2, | Leaving water temp. before BUH (R1T) | Outgoing Flow temperature | 
 |  1   |   0x61,2,105,2, | Outlet PHE(R1T) |                             | 
 |  3   |   0x61,2,105,2, | Outlet Water Heat Exch. Temp. (R1T) |                             | 
 |  15   |   0x61,4,105,2, | Leaving water temp. after BUH (R2T) |                             | 
@@ -319,7 +319,7 @@ Edit this page to enter your comments on the values.
 |  3   |   0x61,4,105,2, | Outlet Water BUH Temp. (R2T) |                             | 
 |  1   |   0x61,6,105,2, | Liquid temperature(R3T) |                             | 
 |  18   |   0x61,6,105,2, | Refrig. Temp. liquid side (R3T) |                             | 
-|  1   |   0x61,8,105,2, | Inlet temperature(R4T) |                             | 
+|  1   |   0x61,8,105,2, | Inlet temperature(R4T) | Return flow temperature | 
 |  18   |   0x61,8,105,2, | Inlet water temp.(R4T) |                             | 
 |  18   |   0x62,0,307,1   | Data Enable/Disable |                             | 
 |  18   |   0x62,1,152,1   | Indoor Unit Address |                             | 
