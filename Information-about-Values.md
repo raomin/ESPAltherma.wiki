@@ -311,10 +311,10 @@ Edit this page to enter your comments on the values.
 |  2   |   0x61,13,105,2, | Ext. indoor ambient sensor (R6T) |                             | 
 |  13   |   0x61,14,105,2, | Ext. indoor ambient sensor (R6T) | This is indoor or outdoor remote/external temp sensor | 
 |  2   |   0x61,14,105,2, | Outdoor Ambient or Ext Sensor |                             | 
-|  15   |   0x61,2,105,2, | Leaving water temp. before BUH (R1T) | Outgoing Flow temperature | 
+|  15   |   0x61,2,105,2, | Leaving water temp. before BUH (R1T) | Outgoing Flow temperature | Caution: if your HP has a built-in BUH, this is NOT the actual LWT! Use R2T below
 |  1   |   0x61,2,105,2, | Outlet PHE(R1T) |                             | 
 |  3   |   0x61,2,105,2, | Outlet Water Heat Exch. Temp. (R1T) |                             | 
-|  15   |   0x61,4,105,2, | Leaving water temp. after BUH (R2T) |                             | 
+|  15   |   0x61,4,105,2, | Leaving water temp. after BUH (R2T) |                             | If your HP has a built-in BUH, this is the sensor that provides correct LWT
 |  1   |   0x61,4,105,2, | Outlet BUH(R2T) |                             | 
 |  3   |   0x61,4,105,2, | Outlet Water BUH Temp. (R2T) |                             | 
 |  1   |   0x61,6,105,2, | Liquid temperature(R3T) |                             | 
