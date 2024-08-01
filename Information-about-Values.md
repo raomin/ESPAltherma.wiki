@@ -11,14 +11,14 @@ Edit this page to enter your comments on the values.
 |  9   |   0x00,0,996,0   | Override All Clear |                             | 
 |  2   |   0x00,0,998,1   |  |                             | 
 |  17   |   0x00,0,998,1   | In-Out separator |                             | 
-|  19   |   0x00,1,152,1   | INV compressor Qty | How many Invertor Compressors are are connected.           | 
+|  19   |   0x00,1,152,1   | INV compressor Qty | How many Invertor Compressors are connected.           | 
 |  18   |   0x00,10,152,1   | O/U MPU ID (xx) |                             | 
 |  1   |   0x00,10,213,1   | O/U MPU ID |                             | 
 |  18   |   0x00,11,152,1   | O/U MPU ID (yy) |                             | 
 |  1   |   0x00,11,213,1   | O/U MPU ID |                             | 
 |  18   |   0x00,12,105,1   | O/U capacity (kW) |                             | 
 |  1   |   0x00,2,152,1   | STD Compressor |                             | 
-|  18   |   0x00,2,152,1   | STD compressor Qty | How many Standard Compressors are are connected.            | 
+|  18   |   0x00,2,152,1   | STD compressor Qty | How many Standard Compressors are connected.            | 
 |  19   |   0x00,3,152,1   | Fan Data Qty |                             | 
 |  19   |   0x00,4,152,1   | Expansion Valve Data Qty |                             | 
 |  19   |   0x00,5,152,1   | 4 Way Valve Data Qty |                             | 
