@@ -306,7 +306,7 @@ Edit this page to enter your comments on the values.
 |  18   |   0x61,10,105,2, | DHW tank temp. (R5T) |                             | 
 |  1   |   0x61,10,105,2, | DHW temperature(R5T) |                             | 
 |  16   |   0x61,12,105,2, | Indoor ambient temp. (R1T) |                             | 
-|  2   |   0x61,12,105,2, | RT Temp. |  The temperature you have set for your Central Heating        | 
+|  2   |   0x61,12,105,2, | RT Temp. |              | 
 |  1   |   0x61,12,105,2, | Remocon thermistor |                             | 
 |  2   |   0x61,13,105,2, | Ext. indoor ambient sensor (R6T) |                             | 
 |  13   |   0x61,14,105,2, | Ext. indoor ambient sensor (R6T) | This is indoor or outdoor remote/external temp sensor | 
@@ -359,7 +359,7 @@ Edit this page to enter your comments on the values.
 |  18   |   0x62,2,306,1   | Storage eco ON/OFF |                             | 
 |  18   |   0x62,2,307,1   | Reheat ON/OFF |                             | 
 |  18   |   0x62,3,105,2, | LW setpoint (add) |  delta you can chose from the _main setpoint_ (on my thermostat it goes from -5 to 5 | 
-|  18   |   0x62,5,105,2, | RT setpoint |                             | 
+|  18   |   0x62,5,105,2, | RT setpoint |   The temperature you have set for your Central Heating         | 
 |  18   |   0x62,7,300,1   | Pwr consumption limit 1 |                             | 
 |  18   |   0x62,7,301,1   | Pwr consumption limit 2 |                             | 
 |  18   |   0x62,7,302,1   | Pwr consumption limit 3 |                             | 
