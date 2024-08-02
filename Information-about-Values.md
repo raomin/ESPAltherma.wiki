@@ -306,7 +306,7 @@ Edit this page to enter your comments on the values.
 |  18   |   0x61,10,105,2, | DHW tank temp. (R5T) |                             | 
 |  1   |   0x61,10,105,2, | DHW temperature(R5T) |                             | 
 |  16   |   0x61,12,105,2, | Indoor ambient temp. (R1T) |                             | 
-|  2   |   0x61,12,105,2, | RT Temp. |                             | 
+|  2   |   0x61,12,105,2, | RT Temp. |  The temperature you have set for your Central Heating        | 
 |  1   |   0x61,12,105,2, | Remocon thermistor |                             | 
 |  2   |   0x61,13,105,2, | Ext. indoor ambient sensor (R6T) |                             | 
 |  13   |   0x61,14,105,2, | Ext. indoor ambient sensor (R6T) | This is indoor or outdoor remote/external temp sensor | 
