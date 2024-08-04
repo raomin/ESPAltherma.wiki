@@ -64,8 +64,8 @@ Edit this page to enter your comments on the values.
 |  1   |   0x10,3,305,1   | Other control 11 |                             | 
 |  1   |   0x10,3,306,1   | Other control 10 |                             | 
 |  1   |   0x10,3,307,1   | Other control 9 |                             | 
-|  19   |   0x10,4,203,1   | Error type |   Gives "Error" text when there's a problem.       | 
-|  19   |   0x10,5,204,1   | Error Code |   Example error code "7H" for water flow issues.  | 
+|  19   |   0x10,4,203,1   | Error type |   Shows "Normal" in normal operation, but "Error" when there's a problem.       | 
+|  19   |   0x10,5,204,1   | Error Code |   Shows "0" in normal operation. Example error code "7H" for water flow issues. | 
 |  1   |   0x10,6,114,2, | Target Discharge Temp. |                             | 
 |  18   |   0x10,6,114,2, | Target Evap. Temp. |                             | 
 |  19   |   0x10,8,114,2, | Target Cond. Temp. |                             | 
@@ -291,7 +291,7 @@ Edit this page to enter your comments on the values.
 |  18   |   0x60,2,315,1   | I/U operation mode | Tells you for what the compressor is running: `DHW` (default) or `Heating` or both `Heating + DHW`                          | 
 |  1   |   0x60,2,315,1   | Indoor Operation Mode |                             | 
 |  19   |   0x60,3,204,1   | Error Code |                             | 
-|  11   |   0x60,4,152,1   | Error detailed code | As example, this will output "4" as part of the 7H-04 error, for "water flow problem during domestic hot water production:.     | 
+|  11   |   0x60,4,152,1   | Error detailed code | Displays "0" in normal operation. As example, this will output "4" as part of the "7H-04" error for "water flow problem during domestic hot water production".     | 
 |  2   |   0x60,4,152,2   | Indoor Unit Code |                             | 
 |  6   |   0x60,4,314,2   | Indoor Unit Code |                             | 
 |  11   |   0x60,5,203,1   | Error type |                             | 
