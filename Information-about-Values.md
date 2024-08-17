@@ -80,7 +80,7 @@ Edit this page to enter your comments on the values.
 |  2   |   0x20,10,105,2, | Leaving brine temp.(R6T) |                             | 
 |  4   |   0x20,10,105,2, | Liquid pipe temp. |                             | 
 |  12   |   0x20,10,105,2, | Liquid pipe temp.(R6T) |                             | 
-|  1   |   0x20,10,105,2, | Liquid temperature(R3T) |                             | 
+|  1   |   0x20,10,105,2, | Liquid temperature(R3T) | Current temp in underfloor   | 
 |  1   |   0x20,12,105,2, | Fin Temp. |                             | 
 |  10   |   0x20,12,105,2, | Heat sink temp. |                             | 
 |  1   |   0x20,12,105,2, | Heat sink temp.(R10T) |                             | 
@@ -304,7 +304,7 @@ Edit this page to enter your comments on the values.
 |  19   |   0x61,0,307,1   | Data Enable/Disable |                             | 
 |  19   |   0x61,1,152,1   | Indoor Unit Address |                             | 
 |  18   |   0x61,10,105,2, | DHW tank temp. (R5T) |                             | 
-|  1   |   0x61,10,105,2, | DHW temperature(R5T) |                             | 
+|  1   |   0x61,10,105,2, | DHW temperature(R5T) | Water tank current temp | 
 |  16   |   0x61,12,105,2, | Indoor ambient temp. (R1T) |                             | 
 |  2   |   0x61,12,105,2, | RT Temp. |              | 
 |  1   |   0x61,12,105,2, | Remocon thermistor |                             | 
