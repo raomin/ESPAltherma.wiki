@@ -75,24 +75,24 @@ Edit this page to enter your comments on the values.
 |  18   |   0x11,3,215,1   | O/U EEPROM (7th 8th digit) |                             | 
 |  18   |   0x11,4,215,1   | O/U EEPROM (10th digit) |                             | 
 |  18   |   0x11,5,214,1   | O/U EEPROM (11th digit) |                             | 
-|  3   |   0x20,0,105,2, | Outdoor air temp. |                             | 
-|  16   |   0x20,0,105,2, | Outdoor air temp.(R1T) |                             | 
+|  3   |   0x20,0,105,2, | Outdoor air temp. | Air temperature measured by the outdoor unit | 
+|  16   |   0x20,0,105,2, | Outdoor air temp.(R1T) | Air temperature measured by the outdoor unit | 
 |  2   |   0x20,10,105,2, | Leaving brine temp.(R6T) |                             | 
-|  4   |   0x20,10,105,2, | Liquid pipe temp. |                             | 
-|  12   |   0x20,10,105,2, | Liquid pipe temp.(R6T) |                             | 
-|  1   |   0x20,10,105,2, | Liquid temperature(R3T) | Current temp in underfloor   | 
+|  4   |   0x20,10,105,2, | Liquid pipe temp. | Refrigerant Temperature. Liquid sidee. | 
+|  12   |   0x20,10,105,2, | Liquid pipe temp.(R6T) | Refrigerant Temperature. Liquid sidee. | 
+|  1   |   0x20,10,105,2, | Liquid temperature(R3T) | Refrigerant Temperature. Liquid side. | 
 |  1   |   0x20,12,105,2, | Fin Temp. |                             | 
 |  10   |   0x20,12,105,2, | Heat sink temp. |                             | 
 |  1   |   0x20,12,105,2, | Heat sink temp.(R10T) |                             | 
-|  3   |   0x20,12,105,2, | INV fin temp. |                             | 
-|  4   |   0x20,12,105,2, | High Pressure |                             | 
-|  3   |   0x20,12,405,2, | High Pressure(T) |                             | 
-|  6   |   0x20,14,105,2, | Low Pressure |                             | 
-|  3   |   0x20,14,105,2, | Pressure sensor |                             | 
-|  10   |   0x20,14,105,2, | Pressure |                             | 
-|  5   |   0x20,14,405,2, | Low Pressure(T) |                             | 
-|  3   |   0x20,14,405,2, | Pressure sensor(T) |                             | 
-|  10   |   0x20,14,405,2, | Pressure(T) |                             | 
+|  3   |   0x20,12,105,2, | INV fin temp. | Inversor Fin temperature | 
+|  4   |   0x20,12,105,2, | High Pressure | Refrigerant Pressure (High side) | 
+|  3   |   0x20,12,405,2, | High Pressure(T) | Refrigerant Temperature based on Mollier Diagram (High side) | 
+|  6   |   0x20,14,105,2, | Low Pressure | Refrigerant Pressure (Low side) | 
+|  3   |   0x20,14,105,2, | Pressure sensor | Refrigerant Pressure | 
+|  10   |   0x20,14,105,2, | Pressure | Refrigerant Pressure  | 
+|  5   |   0x20,14,405,2, | Low Pressure(T) | Refrigerant Temperature based on Mollier Diagram (Low side) | 
+|  3   |   0x20,14,405,2, | Pressure sensor(T) | Refrigerant Temperature based on Mollier Diagram | 
+|  10   |   0x20,14,405,2, | Pressure(T) | Refrigerant Temperature based on Mollier Diagram| 
 |  5   |   0x20,16,105,2   | Not in use |                             | 
 |  1   |   0x20,16,105,2   | Sensor data 9 |                             | 
 |  5   |   0x20,18,105,2   | Not in use |                             | 
@@ -288,7 +288,7 @@ Edit this page to enter your comments on the values.
 |  19   |   0x60,2,301,1   | Silent Mode |                             | 
 |  19   |   0x60,2,302,1   | Freeze Protection |                             | 
 |  19   |   0x60,2,303,1   | Thermostat ON/OFF | This appears to be ANY thermostat: main or additional zone, DHW tank or room frost protection | 
-|  18   |   0x60,2,315,1   | I/U operation mode | Tells you for what the compressor is running: `DHW` (default) or `Heating` or both `Heating + DHW`                          | 
+|  18   |   0x60,2,315,1   | I/U operation mode | Tells you for what the indoor unir is running: `DHW` (default) or `Heating` or both `Heating + DHW`                          | 
 |  1   |   0x60,2,315,1   | Indoor Operation Mode |                             | 
 |  19   |   0x60,3,204,1   | Error Code |                             | 
 |  11   |   0x60,4,152,1   | Error detailed code | Displays "0" in normal operation. As example, this will output "4" as part of the "7H-04" error for "water flow problem during domestic hot water production".     | 
@@ -297,13 +297,13 @@ Edit this page to enter your comments on the values.
 |  11   |   0x60,5,203,1   | Error type |                             | 
 |  17   |   0x60,6,219,1   | I/U capacity code |                             | 
 |  2   |   0x60,6,219,1   | Indoor Unit Capacity |                             | 
-|  18   |   0x60,7,105,2, | DHW setpoint |                             | 
+|  18   |   0x60,7,105,2, | DHW setpoint | Domestic Hot Water target temperature | 
 |  1   |   0x60,7,105,2, | R/C Setpoint |                             | 
 |  1   |   0x60,9,105,2, | H/P Outlet Setpoint |                             | 
-|  18   |   0x60,9,105,2, | LW setpoint (main) |   target temperature from your _water logic_ (function of the external temp) | 
+|  18   |   0x60,9,105,2, | LW setpoint (main) | Main zone target temperature from your _water logic_ (function of the external temp) | 
 |  19   |   0x61,0,307,1   | Data Enable/Disable |                             | 
 |  19   |   0x61,1,152,1   | Indoor Unit Address |                             | 
-|  18   |   0x61,10,105,2, | DHW tank temp. (R5T) |                             | 
+|  18   |   0x61,10,105,2, | DHW tank temp. (R5T) | Water tank current temp | 
 |  1   |   0x61,10,105,2, | DHW temperature(R5T) | Water tank current temp | 
 |  16   |   0x61,12,105,2, | Indoor ambient temp. (R1T) |                             | 
 |  2   |   0x61,12,105,2, | RT Temp. |              | 
@@ -311,7 +311,7 @@ Edit this page to enter your comments on the values.
 |  2   |   0x61,13,105,2, | Ext. indoor ambient sensor (R6T) |                             | 
 |  13   |   0x61,14,105,2, | Ext. indoor ambient sensor (R6T) | This is indoor or outdoor remote/external temp sensor | 
 |  2   |   0x61,14,105,2, | Outdoor Ambient or Ext Sensor |                             | 
-|  15   |   0x61,2,105,2, | Leaving water temp. before BUH (R1T) | Outgoing Flow temperature - Caution: if your HP has a built-in BUH, this is NOT the actual LWT! Use R2T below | 
+|  15   |   0x61,2,105,2, | Leaving water temp. before BUH (R1T) | Outgoing Flow temperature - Caution: if your HP has a built-in BUH, this is NOT the actual LWT! Use R2T below. This is the temperature before the BUH if needed in hard weathers to reach target LWT. | 
 |  1   |   0x61,2,105,2, | Outlet PHE(R1T) |                             | 
 |  3   |   0x61,2,105,2, | Outlet Water Heat Exch. Temp. (R1T) |                             | 
 |  15   |   0x61,4,105,2, | Leaving water temp. after BUH (R2T) | If your HP has a built-in BUH, this is the sensor that provides correct LWT| 
@@ -319,12 +319,12 @@ Edit this page to enter your comments on the values.
 |  3   |   0x61,4,105,2, | Outlet Water BUH Temp. (R2T) |                             | 
 |  1   |   0x61,6,105,2, | Liquid temperature(R3T) |                             | 
 |  18   |   0x61,6,105,2, | Refrig. Temp. liquid side (R3T) |                             | 
-|  1   |   0x61,8,105,2, | Inlet temperature(R4T) | Return flow temperature | 
+|  1   |   0x61,8,105,2, | Inlet temperature(R4T) | Return flow temperature. This is the temperature used to calculate delta T. | 
 |  18   |   0x61,8,105,2, | Inlet water temp.(R4T) |                             | 
 |  18   |   0x62,0,307,1   | Data Enable/Disable |                             | 
 |  18   |   0x62,1,152,1   | Indoor Unit Address |                             | 
 |  18   |   0x62,11,105,1, | Water pressure |                             | 
-|  18   |   0x62,12,152,1   | Water pump signal (0:max-100:stop) |                             | 
+|  18   |   0x62,12,152,1   | Water pump signal (0:max-100:stop) | Water pump variable rate. 80% by defaul while operating.  | 
 |  2   |   0x62,13,152,1   | 3 way Valve Mixing 1 |                             | 
 |  16   |   0x62,13,152,1   | [Future] 3 way Valve Mixing 1 |                             | 
 |  2   |   0x62,14,152,1   | 3 way Valve Mixing 2 |                             | 
@@ -358,7 +358,7 @@ Edit this page to enter your comments on the values.
 |  18   |   0x62,2,305,1   | Storage comfort ON/OFF |                             | 
 |  18   |   0x62,2,306,1   | Storage eco ON/OFF |                             | 
 |  18   |   0x62,2,307,1   | Reheat ON/OFF |                             | 
-|  18   |   0x62,3,105,2, | LW setpoint (add) |  delta you can chose from the _main setpoint_ (on my thermostat it goes from -5 to 5 | 
+|  18   |   0x62,3,105,2, | LW setpoint (add) | Secondary zone LWT target | 
 |  18   |   0x62,5,105,2, | RT setpoint |   The temperature you have set for your Central Heating         | 
 |  18   |   0x62,7,300,1   | Pwr consumption limit 1 |                             | 
 |  18   |   0x62,7,301,1   | Pwr consumption limit 2 |                             | 
@@ -422,10 +422,10 @@ Edit this page to enter your comments on the values.
 |  17   |   0x64,3,105,2   | BE_COP |                             | 
 |  17   |   0x64,5,105,2, | Hybrid Heating Target Temp. |                             | 
 |  17   |   0x64,7,105,2, | Boiler Heating Target Temp. |                             | 
-|  2   |   0x64,9,300,1   | Main pump |                             | 
-|  2   |   0x64,9,301,1   | Add pump |                             | 
-|  12   |   0x64,9,301,1   | Main pump |                             | 
-|  12   |   0x64,9,302,1   | Add pump |                             | 
+|  2   |   0x64,9,300,1   | Main pump | Main zone pump running | 
+|  2   |   0x64,9,301,1   | Add pump | Secondary zone pump running | 
+|  12   |   0x64,9,301,1   | Main pump | Main zone pump running | 
+|  12   |   0x64,9,302,1   | Add pump | Secondary zone pump running  | 
 |  2   |   0xA0,0,119,2, | Suction temp |                             | 
 |  2   |   0xA0,10,152,1   | O/U MPU ID |                             | 
 |  2   |   0xA0,11,152,1   | O/U MPU ID |                             | 
