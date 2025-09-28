@@ -355,7 +355,7 @@ Edit this page to enter your comments on the values.
 |  18   |   0x62,2,302,1   | System OFF (ON:System off) |                             | 
 |  18   |   0x62,2,303,1   | Space heating Operation ON/OFF |                             | 
 |  18   |   0x62,2,304,1   | Powerful DHW Operation. ON/OFF |                             | 
-|  18   |   0x62,2,305,1   | Storage comfort ON/OFF |                             | 
+|  18   |   0x62,2,305,1   | Storage comfort ON/OFF |  ON when scheduled to heat DHW to Comfort temperature   | 
 |  18   |   0x62,2,306,1   | Storage eco ON/OFF |                             | 
 |  18   |   0x62,2,307,1   | Reheat ON/OFF |                             | 
 |  18   |   0x62,3,105,2, | LW setpoint (add) | Secondary zone LWT target | 
