@@ -274,7 +274,7 @@ Edit this page to enter your comments on the values.
 |  1   |   0x60,12,304,1   | BUH1 |                             | 
 |  19   |   0x60,12,305,1   | BSH | Booster Heater (DHW cylinder immersion heater) | 
 |  18   |   0x60,12,306,1   | 3way valve(On:DHW_Off:Space) |                             | 
-|  1   |   0x60,12,306,1   | 4way Valve(Space/DHW) |                             | 
+|  1   |   0x60,12,306,1   | 4way Valve(Space/DHW) | 4way valve is to switch between cooling and heating operation, right? The 3way valve switches DHW and space operation | 
 |  18   |   0x60,12,307,1   | 2way valve(On:Heat_Off:Cool) |                             | 
 |  1   |   0x60,12,307,1   | 3way Valve(Cool/Heat) |                             | 
 |  18   |   0x60,13,152,1   | Indoor Option Code |                             | 
