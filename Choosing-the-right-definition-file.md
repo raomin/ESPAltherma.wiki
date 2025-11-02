@@ -27,3 +27,4 @@ Choosing the wrong definition file will not prevent ESPAltherma to work, you may
 | ALTHERMA(TOP-GRADE).h |   3 H HT  High temperature     |              |
 | DAIKIN_MINI_INVERTER_CHILLER04-08KW.h |          |              |
 | DEFAULT.h |     Good if you're not sure     |              |
+| Altherma(EBLA-EDLA D series 4-8kW Monobloc).h |     Altherma monobloc 4-8Kw     |    EBLA06D3V3 etc          |
