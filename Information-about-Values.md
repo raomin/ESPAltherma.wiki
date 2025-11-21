@@ -318,12 +318,12 @@ Edit this page to enter your comments on the values.
 |  1   |   0x61,4,105,2, | Outlet BUH(R2T) |                             | 
 |  3   |   0x61,4,105,2, | Outlet Water BUH Temp. (R2T) |                             | 
 |  1   |   0x61,6,105,2, | Liquid temperature(R3T) |                             | 
-|  18   |   0x61,6,105,2, | Refrig. Temp. liquid side (R3T) |                             | 
-|  1   |   0x61,8,105,2, | Inlet temperature(R4T) | Return flow temperature. This is the temperature used to calculate delta T. | 
+|  18   |   0x61,6,105,2, | Refrig. Temp. liquid side (R3T) |                             | n
+|  1   |   0x61,8,105,2, | Inlet temperature(R4T) | Return flow temperature. This is the temperatcreo calculate delta T. | 
 |  18   |   0x61,8,105,2, | Inlet water temp.(R4T) |                             | 
 |  18   |   0x62,0,307,1   | Data Enable/Disable |                             | 
 |  18   |   0x62,1,152,1   | Indoor Unit Address |                             | 
-|  18   |   0x62,11,105,1, | Water pressure |                             | 
+|  18   |   0x62,11,105,1, | Water pressure | This is the actual PSI reading on the LCD screen!        | 
 |  18   |   0x62,12,152,1   | Water pump signal (0:max-100:stop) | Water pump variable rate. 80% by defaul while operating.  | 
 |  2   |   0x62,13,152,1   | 3 way Valve Mixing 1 |                             | 
 |  16   |   0x62,13,152,1   | [Future] 3 way Valve Mixing 1 |                             | 
